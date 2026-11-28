@@ -7,7 +7,7 @@
 만든 것을 실제로 배포하고, 잘 되는지 검증한 결과까지 기록합니다.
 
 [![상권분석 매니저](https://img.shields.io/badge/LIVE-%EC%83%81%EA%B6%8C%EB%B6%84%EC%84%9D%20%EB%A7%A4%EB%8B%88%EC%A0%80-1B5CBE?style=for-the-badge&logo=googlecloud&logoColor=white)](https://harness-commercial.web.app)
-[![지금 추천](https://img.shields.io/badge/LIVE-%EC%A7%80%EA%B8%88%20%EC%B6%94%EC%B2%9C-F97316?style=for-the-badge&logo=github&logoColor=white)](https://ow-wl.github.io/NowRecommend/)
+[![지금 추천](https://img.shields.io/badge/LIVE-%EC%A7%80%EA%B8%88%20%EC%B6%94%EC%B2%9C-F97316?style=for-the-badge&logo=github&logoColor=white)](https://nowrec.kr/)
 
 </div>
 
@@ -52,7 +52,7 @@
 ![pgvector](https://img.shields.io/badge/pgvector-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
-[저장소](https://github.com/Ow-wL/NowRecommend) · [서비스 열기](https://ow-wl.github.io/NowRecommend/)
+[저장소](https://github.com/Ow-wL/NowRecommend) · [서비스 열기](https://nowrec.kr/)
 
 </td>
 </tr>
@@ -61,7 +61,10 @@
 
 ### 🎵 LyricsOverlay
 
-음악 플레이어의 가사 창을 Windows 기본 OCR로 읽어 투명 오버레이로 띄워 주는 데스크톱 앱. 직접 쓰려고 만들었고 두 번 릴리스했습니다.
+멜론에서 듣는 노래의 가사를 Windows OCR로 읽어, 지금 쓰는 화면 위에 띄워 주는 데스크톱 앱. 직접 쓰려고 만들어 1.4.0까지 꾸준히 릴리스했습니다.
+
+- OCR 결과를 원본 가사와 비교해 오타를 바로잡는 보정
+- 웹 연동의 허용 범위를 서비스 측에 문의하고, 답변을 받을 때까지 실행 파일 배포를 멈춤
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Qt](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
@@ -72,15 +75,18 @@
 </td>
 <td width="50%" valign="top">
 
-### 📡 NetPulse · 진행 중
+### 📡 NetPulse
 
-간헐적인 네트워크 끊김을 기록하고 원인 구간을 좁혀 주는 Windows 진단 도구. WPF로 만든 첫 버전을 WinUI 3로 다시 만들고 있습니다.
+간헐적인 네트워크 끊김을 기록하고, 어디서 끊겼는지 근거를 모아 보여 주는 Windows 11 진단 앱. WPF로 만든 첫 버전을 WinUI 3로 다시 만들어 1.0.0을 릴리스했습니다.
+
+- 끊김마다 어느 구간을 먼저 볼지 관측 근거와 함께 제시
+- 통신사에 보낼 리포트를 식별 정보를 가린 HTML 한 파일로 내보내기
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![WinUI 3](https://img.shields.io/badge/WinUI_3-0078D4?style=flat-square&logo=windows11&logoColor=white)
 
-[저장소](https://github.com/Ow-wL/NetPulse)
+[저장소](https://github.com/Ow-wL/NetPulse) · [내려받기](https://github.com/Ow-wL/NetPulse/releases)
 
 </td>
 </tr>
@@ -98,6 +104,7 @@
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
 
 **Desktop**
 
@@ -138,12 +145,13 @@
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
 
 ## 🤝 일하는 방식
 
-Claude Code 같은 AI 에이전트를 적극적으로 씁니다. 대신 작업 규칙과 완료 기준을 문서로 먼저 정하고, 테스트와 검증 단계를 통과한 것만 반영합니다. 무엇을 만들지와 어떤 결정을 내릴지는 제가 정하고, 그 기록을 저장소에 남깁니다.
+Claude Code와 Codex 같은 AI 에이전트를 적극적으로 씁니다. 대신 작업 규칙과 완료 기준을 문서로 먼저 정하고, 테스트와 검증 단계를 통과한 것만 반영합니다. 무엇을 만들지와 어떤 결정을 내릴지는 제가 정하고, 그 기록을 저장소에 남깁니다.
 
 ## 🌱 걸어온 길
 
@@ -151,9 +159,11 @@ Claude Code 같은 AI 에이전트를 적극적으로 씁니다. 대신 작업 �
 |---|---|---|
 | 2025.04 ~ 05 | [CP_project](https://github.com/Ow-wL/CP_project) | Java Swing으로 만든 문구 복사 도구. 설치 파일까지 제작 |
 | 2025.04 ~ 05 | [Intranet_WPF](https://github.com/Ow-wL/Intranet_WPF) | C# WPF 클라이언트와 Node.js · MySQL 서버로 만든 게시판 (학습용) |
-| 2026.04 ~ 06 | [LyricsOverlay](https://github.com/Ow-wL/LyricsOverlay) | 개인 프로젝트를 릴리스까지 |
-| 2026.10 ~ 11 | 상권분석 매니저, 지금 추천 | 운영 배포와 검증 |
+| 2026.04 ~ | [LyricsOverlay](https://github.com/Ow-wL/LyricsOverlay) | 개인 프로젝트를 릴리스까지, 이후 1.4.0까지 개선 |
+| 2026.09 ~ | [SBB](https://github.com/Ow-wL/SBB) | Spring Boot로 질문·답변 게시판을 만들며 학습 |
+| 2026.10 ~ | 상권분석 매니저, 지금 추천 | 운영 배포와 검증, 계속 개선 중 |
 | 2026.11 | 경주 해커톤 참가 | 직무 체험 시뮬레이션 프로토타입 "잡네비" 제작 |
+| 2026.11 | [NetPulse](https://github.com/Ow-wL/NetPulse) | WinUI 3로 다시 만들어 1.0.0 릴리스 |
 
 <div align="center">
 
