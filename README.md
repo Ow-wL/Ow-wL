@@ -9,6 +9,7 @@
 [![상권분석 매니저](https://img.shields.io/badge/LIVE-%EC%83%81%EA%B6%8C%EB%B6%84%EC%84%9D%20%EB%A7%A4%EB%8B%88%EC%A0%80-1B5CBE?style=for-the-badge&logo=googlecloud&logoColor=white)](https://harness-commercial.web.app)
 [![지금 추천](https://img.shields.io/badge/LIVE-%EC%A7%80%EA%B8%88%20%EC%B6%94%EC%B2%9C-F97316?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nowrec.kr/)
 [![NetPulse](https://img.shields.io/badge/DOWNLOAD-NetPulse-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Ow-wL/NetPulse/releases)
+[![LyricsOverlay](https://img.shields.io/badge/DOWNLOAD-LyricsOverlay-7C3AED?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Ow-wL/LyricsOverlay/releases)
 
 </div>
 
@@ -20,8 +21,8 @@
 
 누구나 지금 접속해 볼 수 있습니다
 
-![상권분석](https://img.shields.io/website?url=https%3A%2F%2Fharness-commercial.web.app&label=%EC%83%81%EA%B6%8C%EB%B6%84%EC%84%9D&up_message=%EC%9A%B4%EC%98%81%20%EC%A4%91&down_message=%EC%A0%90%EA%B2%80%20%EC%A4%91&style=flat-square)
-![지금 추천](https://img.shields.io/website?url=https%3A%2F%2Fnowrec.kr&label=%EC%A7%80%EA%B8%88%20%EC%B6%94%EC%B2%9C&up_message=%EC%9A%B4%EC%98%81%20%EC%A4%91&down_message=%EC%A0%90%EA%B2%80%20%EC%A4%91&style=flat-square)
+[![상권분석](https://img.shields.io/website?url=https%3A%2F%2Fharness-commercial.web.app&label=%EC%83%81%EA%B6%8C%EB%B6%84%EC%84%9D&up_message=%EC%9A%B4%EC%98%81%20%EC%A4%91&down_message=%EC%A0%90%EA%B2%80%20%EC%A4%91&style=flat-square)](https://harness-commercial.web.app)
+[![지금 추천](https://img.shields.io/website?url=https%3A%2F%2Fnowrec.kr&label=%EC%A7%80%EA%B8%88%20%EC%B6%94%EC%B2%9C&up_message=%EC%9A%B4%EC%98%81%20%EC%A4%91&down_message=%EC%A0%90%EA%B2%80%20%EC%A4%91&style=flat-square)](https://nowrec.kr/)
 
 </td>
 <td width="33%" align="center" valign="top">
@@ -30,8 +31,8 @@
 
 버전을 올리며 계속 고칩니다
 
-![NetPulse](https://img.shields.io/github/v/release/Ow-wL/NetPulse?label=NetPulse&style=flat-square&color=0078D4)
-![LyricsOverlay](https://img.shields.io/github/v/release/Ow-wL/LyricsOverlay?label=LyricsOverlay&style=flat-square&color=41CD52)
+[![NetPulse](https://img.shields.io/github/v/release/Ow-wL/NetPulse?label=NetPulse&style=flat-square&color=0078D4)](https://github.com/Ow-wL/NetPulse/releases)
+[![LyricsOverlay](https://img.shields.io/github/v/release/Ow-wL/LyricsOverlay?label=LyricsOverlay&style=flat-square&color=41CD52)](https://github.com/Ow-wL/LyricsOverlay/releases)
 
 </td>
 <td width="33%" align="center" valign="top">
@@ -40,16 +41,16 @@
 
 푸시할 때마다 테스트가 돕니다
 
-![상권분석](https://img.shields.io/github/actions/workflow/status/Ow-wL/harness-commercial/check.yml?label=%EC%83%81%EA%B6%8C%EB%B6%84%EC%84%9D&style=flat-square)
-![지금 추천](https://img.shields.io/github/actions/workflow/status/Ow-wL/NowRecommend/server-ci.yml?label=%EC%A7%80%EA%B8%88%20%EC%B6%94%EC%B2%9C&style=flat-square)
-![NetPulse](https://img.shields.io/github/actions/workflow/status/Ow-wL/NetPulse/ci.yml?label=NetPulse&style=flat-square)
-![LyricsOverlay](https://img.shields.io/github/actions/workflow/status/Ow-wL/LyricsOverlay/tests.yml?label=LyricsOverlay&style=flat-square)
+[![상권분석](https://img.shields.io/github/actions/workflow/status/Ow-wL/harness-commercial/check.yml?label=%EC%83%81%EA%B6%8C%EB%B6%84%EC%84%9D&style=flat-square)](https://github.com/Ow-wL/harness-commercial/actions)
+[![지금 추천](https://img.shields.io/github/actions/workflow/status/Ow-wL/NowRecommend/server-ci.yml?label=%EC%A7%80%EA%B8%88%20%EC%B6%94%EC%B2%9C&style=flat-square)](https://github.com/Ow-wL/NowRecommend/actions)
+[![NetPulse](https://img.shields.io/github/actions/workflow/status/Ow-wL/NetPulse/ci.yml?label=NetPulse&style=flat-square)](https://github.com/Ow-wL/NetPulse/actions)
+[![LyricsOverlay](https://img.shields.io/github/actions/workflow/status/Ow-wL/LyricsOverlay/tests.yml?label=LyricsOverlay&style=flat-square)](https://github.com/Ow-wL/LyricsOverlay/actions)
 
 </td>
 </tr>
 </table>
 
-<sub>위 배지는 지금 이 순간의 상태를 실시간으로 보여 줍니다.</sub>
+<sub>위 배지는 지금 이 순간의 상태를 실시간으로 보여 주고, 누르면 해당 서비스나 릴리스 페이지로 이동합니다.</sub>
 
 ## 🚀 대표 프로젝트
 
@@ -57,7 +58,7 @@
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://harness-commercial.web.app"><img src="https://raw.githubusercontent.com/Ow-wL/harness-commercial/master/docs/images/result-light.png" alt="상권분석 매니저 분석 결과 화면" width="100%"></a>
+<a href="https://harness-commercial.web.app"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/harness-commercial.png" alt="상권분석 매니저 분석 결과 화면" width="100%"></a>
 
 ### 🗺️ 우리동네 상권분석 매니저
 
@@ -105,7 +106,7 @@
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Ow-wL/NetPulse"><img src="https://raw.githubusercontent.com/Ow-wL/NetPulse/main/docs/images/home.webp" alt="NetPulse 측정 중인 홈 화면" width="100%"></a>
+<a href="https://github.com/Ow-wL/NetPulse/releases"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/netpulse.png" alt="NetPulse 측정 중인 홈 화면" width="100%"></a>
 
 ### 📡 NetPulse
 
@@ -127,7 +128,7 @@
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Ow-wL/LyricsOverlay"><img src="https://raw.githubusercontent.com/Ow-wL/LyricsOverlay/main/asset/screenshots/overlay.png" alt="바탕화면 위에 떠 있는 가사 오버레이" width="100%"></a>
+<a href="https://github.com/Ow-wL/LyricsOverlay/releases"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/lyricsoverlay.png" alt="바탕화면 위에 떠 있는 가사 오버레이" width="100%"></a>
 
 ### 🎵 LyricsOverlay
 
@@ -144,7 +145,7 @@
 ![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-[저장소](https://github.com/Ow-wL/LyricsOverlay)
+**[릴리스 보기](https://github.com/Ow-wL/LyricsOverlay/releases)** · [저장소](https://github.com/Ow-wL/LyricsOverlay)
 
 </td>
 </tr>
