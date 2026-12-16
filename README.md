@@ -1,111 +1,43 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=200&section=header&text=Lee%20JooHyoung&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Build%20it.%20Ship%20it.%20Verify%20it.&descSize=20&descAlignY=57&animation=fadeIn" alt="Lee JooHyoung" width="100%" />
+<img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/hero.svg" alt="Lee JooHyoung · Full-stack Web Developer · 만들고, 배포하고, 잘 되는지 검증합니다" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=Full-stack+Web+Developer;TypeScript+%2B+React+%2B+FastAPI;2+services+in+production;3+desktop+apps+released" alt="Full-stack Web Developer" />
+<br>
 
-**TypeScript · React와 FastAPI로 웹 서비스를 만들고, 배포하고, 운영합니다.**
+<img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/title-web.svg" alt="운영 중인 웹 서비스" width="100%">
+
+<a href="https://harness-commercial.web.app"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/card-sangkwon.png" alt="우리동네 상권분석 매니저: 인천 지도에서 자리와 업종을 고르면 공개 데이터로 다섯 관점을 분석하는 웹 서비스. 팀 프로젝트로 스코어링 엔진을 뺀 전부를 담당. React, TypeScript, FastAPI, Cloud Run" width="412"></a>
+<a href="https://nowrec.kr/"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/card-nowrec.png" alt="지금 추천: 지금 상황을 한 문장으로 적으면 음식과 음악을 골라 주는 웹 서비스. 개인 프로젝트. React, TypeScript, FastAPI, pgvector, Gemini" width="412"></a>
+
+<a href="https://harness-commercial.web.app"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/btn-sangkwon-open.svg" alt="상권분석 열기" width="200"></a>
+<a href="https://github.com/Ow-wL/harness-commercial"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/btn-sangkwon-code.svg" alt="상권분석 코드" width="200"></a>
+<a href="https://nowrec.kr/"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/btn-nowrec-open.svg" alt="지금 추천 열기" width="200"></a>
+<a href="https://github.com/Ow-wL/NowRecommend"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/btn-nowrec-code.svg" alt="지금 추천 코드" width="200"></a>
+
+<br>
+
+<img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/title-apps.svg" alt="릴리스한 Windows 앱" width="100%">
+
+<a href="https://github.com/Ow-wL/bium"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/card-bium.png" alt="비움(Bium): 용량을 지도로 보여 주고 고른 파일만 휴지통으로 보내는 디스크 정리 앱. Rust, Tauri, React" width="272"></a>
+<a href="https://github.com/Ow-wL/ClutchLink"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/card-clutchlink.png" alt="ClutchLink: 게임 중 인터넷 연결을 기록하고 렉이 어디서 생겼는지 근거와 함께 보여 주는 앱. C#, .NET, WinUI 3" width="272"></a>
+<a href="https://github.com/Ow-wL/LyricsOverlay"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/card-lyrics.png" alt="LyricsOverlay: 듣는 노래의 가사를 OCR로 읽어 화면 위에 띄우는 앱. Python, PySide6, OpenCV" width="272"></a>
+
+<a href="https://github.com/Ow-wL/bium/releases/latest"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/btn-bium.svg" alt="비움 내려받기" width="272"></a>
+<a href="https://github.com/Ow-wL/ClutchLink/releases/latest"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/btn-clutchlink.svg" alt="ClutchLink 내려받기" width="272"></a>
+<a href="https://github.com/Ow-wL/LyricsOverlay/releases/latest"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/btn-lyrics.svg" alt="LyricsOverlay 릴리스 보기" width="272"></a>
+
+<br>
+
+<img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/title-stack.svg" alt="기술 스택" width="100%">
+
+<img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/stack.svg" alt="주력: TypeScript, React, Vite, Python, FastAPI, PostgreSQL, Google Cloud, Docker, GitHub Actions. 데스크톱: C#, .NET, Rust, Tauri, Qt. 학습: Java, Spring Boot, Node.js, MySQL, C, C++. AI와 도구: Gemini API, Claude API, Claude Code, Codex, Figma, Notion" width="100%">
+
+<br>
+
+**규칙과 완료 기준을 먼저 적고, 테스트를 통과한 변경만 반영합니다.**<br>
+AI 에이전트를 적극적으로 쓰되 결정은 제가 하고, 안 된 것과 한계도 저장소에 남깁니다.
 
 </div>
-
-## 🌐 운영 중인 웹 서비스
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://harness-commercial.web.app"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/harness-commercial.png" alt="상권분석 매니저 분석 결과 화면" width="100%"></a>
-
-### 우리동네 상권분석 매니저
-
-인천 지도에서 자리와 업종을 고르면 공개 데이터로 다섯 관점을 분석해 줍니다.
-
-- 팀 프로젝트 · 스코어링 엔진을 뺀 전부 담당
-- 버전별 회귀 테스트, 트래픽 없이 먼저 검증하는 배포 절차
-
-<sub>React · TypeScript · FastAPI · Cloud Run · Claude API</sub>
-
-**[서비스 열기](https://harness-commercial.web.app)** · [저장소](https://github.com/Ow-wL/harness-commercial)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://nowrec.kr/"><img src="https://raw.githubusercontent.com/Ow-wL/NowRecommend/main/public/og.png" alt="지금 추천 소개 이미지" width="100%"></a>
-
-### 지금 추천
-
-지금 상황을 한 문장으로 적으면 어울리는 음식과 음악을 골라 줍니다.
-
-- 개인 프로젝트 · 기획부터 배포와 운영까지
-- AI가 실패하면 유사도 검색으로 넘어가 답이 끊기지 않음
-
-<sub>React · TypeScript · FastAPI · PostgreSQL(pgvector) · Gemini API</sub>
-
-**[서비스 열기](https://nowrec.kr/)** · [저장소](https://github.com/Ow-wL/NowRecommend)
-
-</td>
-</tr>
-</table>
-
-## 🖥️ 릴리스한 Windows 앱
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-<a href="https://github.com/Ow-wL/bium"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/bium.png" alt="비움 용량 지도 화면" width="100%"></a>
-
-### 비움 (Bium)
-
-무엇이 용량을 차지하는지 보여 주고, 고른 파일만 휴지통으로 보내는 디스크 정리 앱
-
-<sub>Rust · Tauri · React</sub>
-
-**[내려받기](https://github.com/Ow-wL/bium/releases/latest)** · [저장소](https://github.com/Ow-wL/bium)
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/Ow-wL/ClutchLink"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/clutchlink.png" alt="ClutchLink 측정 중인 홈 화면" width="100%"></a>
-
-### ClutchLink
-
-게임하는 동안 연결을 기록하고, 렉이 어디서 생겼는지 근거를 보여 주는 앱
-
-<sub>C# · .NET · WinUI 3</sub>
-
-**[내려받기](https://github.com/Ow-wL/ClutchLink/releases/latest)** · [저장소](https://github.com/Ow-wL/ClutchLink)
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/Ow-wL/LyricsOverlay"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/lyricsoverlay.png" alt="바탕화면 위에 떠 있는 가사 오버레이" width="100%"></a>
-
-### LyricsOverlay
-
-멜론에서 듣는 노래의 가사를 OCR로 읽어 화면 위에 띄워 주는 앱
-
-<sub>Python · PySide6 · OpenCV</sub>
-
-**[릴리스 보기](https://github.com/Ow-wL/LyricsOverlay/releases/latest)** · [저장소](https://github.com/Ow-wL/LyricsOverlay)
-
-</td>
-</tr>
-</table>
-
-## 🛠️ 기술 스택
-
-| | |
-|---|---|
-| **주력** | <img src="https://skillicons.dev/icons?i=ts,react,vite,py,fastapi,postgres,gcp,docker,githubactions" alt="TypeScript, React, Vite, Python, FastAPI, PostgreSQL, Google Cloud, Docker, GitHub Actions" height="40"> |
-| **데스크톱** | <img src="https://skillicons.dev/icons?i=cs,dotnet,rust,tauri,qt" alt="C#, .NET, Rust, Tauri, Qt" height="40"> |
-| **학습** | <img src="https://skillicons.dev/icons?i=java,spring,nodejs,mysql,c,cpp" alt="Java, Spring Boot, Node.js, MySQL, C, C++" height="40"> |
-| **AI · 도구** | Gemini API, Claude API, Claude Code, Codex, Figma, Notion |
-
-## 🤝 일하는 방식
-
-- **규칙과 완료 기준을 먼저 적고 시작합니다.** AI 에이전트를 적극적으로 쓰되, 결정은 제가 합니다.
-- **테스트를 통과한 변경만 반영합니다.** 안 된 것과 한계도 저장소에 그대로 남깁니다.
 
 <details>
 <summary><b>걸어온 길</b></summary>
@@ -123,4 +55,4 @@
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=100&section=footer" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/footer.svg" alt="Build it. Ship it. Verify it." width="100%">
