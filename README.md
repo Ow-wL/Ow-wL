@@ -2,13 +2,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=220&section=header&text=Lee%20JooHyoung&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Build%20it.%20Ship%20it.%20Verify%20it.&descSize=20&descAlignY=56&animation=fadeIn" alt="Lee JooHyoung" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=Web+%2B+Desktop+Developer;2+services+in+production;2+desktop+apps+released;I+write+down+what+did+not+work%2C+too" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=Web+%2B+Desktop+Developer;2+services+in+production;3+desktop+apps+released;I+write+down+what+did+not+work%2C+too" alt="typing" />
 
 ### 만든 것을 실제로 배포하고, 잘 되는지 검증한 결과까지 기록합니다.
 
 [![상권분석 매니저](https://img.shields.io/badge/LIVE-%EC%83%81%EA%B6%8C%EB%B6%84%EC%84%9D%20%EB%A7%A4%EB%8B%88%EC%A0%80-1B5CBE?style=for-the-badge&logo=googlecloud&logoColor=white)](https://harness-commercial.web.app)
 [![지금 추천](https://img.shields.io/badge/LIVE-%EC%A7%80%EA%B8%88%20%EC%B6%94%EC%B2%9C-F97316?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nowrec.kr/)
-[![NetPulse](https://img.shields.io/badge/DOWNLOAD-NetPulse-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Ow-wL/NetPulse/releases)
+[![ClutchLink](https://img.shields.io/badge/DOWNLOAD-ClutchLink-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Ow-wL/NetPulse/releases)
+[![비움](https://img.shields.io/badge/DOWNLOAD-%EB%B9%84%EC%9B%80%20Bium-14213D?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/Ow-wL/bium/releases)
 [![LyricsOverlay](https://img.shields.io/badge/DOWNLOAD-LyricsOverlay-7C3AED?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Ow-wL/LyricsOverlay/releases)
 
 </div>
@@ -27,23 +28,25 @@
 </td>
 <td width="33%" align="center" valign="top">
 
-### 🖥️ 릴리스한 데스크톱 앱 2개
+### 🖥️ 릴리스한 데스크톱 앱 3개
 
 버전을 올리며 계속 고칩니다
 
-[![NetPulse](https://img.shields.io/github/v/release/Ow-wL/NetPulse?label=NetPulse&style=flat-square&color=0078D4)](https://github.com/Ow-wL/NetPulse/releases)
+[![ClutchLink](https://img.shields.io/github/v/release/Ow-wL/NetPulse?label=ClutchLink&style=flat-square&color=0078D4)](https://github.com/Ow-wL/NetPulse/releases)
+[![비움](https://img.shields.io/github/v/release/Ow-wL/bium?label=%EB%B9%84%EC%9B%80&style=flat-square&color=2BB39A)](https://github.com/Ow-wL/bium/releases)
 [![LyricsOverlay](https://img.shields.io/github/v/release/Ow-wL/LyricsOverlay?label=LyricsOverlay&style=flat-square&color=41CD52)](https://github.com/Ow-wL/LyricsOverlay/releases)
 
 </td>
 <td width="33%" align="center" valign="top">
 
-### ✅ 네 프로젝트 모두 자동 검사
+### ✅ 다섯 프로젝트 모두 자동 검사
 
-푸시할 때마다 테스트가 돕니다
+푸시나 릴리스 때마다 테스트가 돕니다
 
 [![상권분석](https://img.shields.io/github/actions/workflow/status/Ow-wL/harness-commercial/check.yml?label=%EC%83%81%EA%B6%8C%EB%B6%84%EC%84%9D&style=flat-square)](https://github.com/Ow-wL/harness-commercial/actions)
 [![지금 추천](https://img.shields.io/github/actions/workflow/status/Ow-wL/NowRecommend/server-ci.yml?label=%EC%A7%80%EA%B8%88%20%EC%B6%94%EC%B2%9C&style=flat-square)](https://github.com/Ow-wL/NowRecommend/actions)
-[![NetPulse](https://img.shields.io/github/actions/workflow/status/Ow-wL/NetPulse/ci.yml?label=NetPulse&style=flat-square)](https://github.com/Ow-wL/NetPulse/actions)
+[![ClutchLink](https://img.shields.io/github/actions/workflow/status/Ow-wL/NetPulse/ci.yml?label=ClutchLink&style=flat-square)](https://github.com/Ow-wL/NetPulse/actions)
+[![비움](https://img.shields.io/github/actions/workflow/status/Ow-wL/bium/release.yml?label=%EB%B9%84%EC%9B%80&style=flat-square)](https://github.com/Ow-wL/bium/actions)
 [![LyricsOverlay](https://img.shields.io/github/actions/workflow/status/Ow-wL/LyricsOverlay/tests.yml?label=LyricsOverlay&style=flat-square)](https://github.com/Ow-wL/LyricsOverlay/actions)
 
 </td>
@@ -67,6 +70,7 @@
 **역할** · 팀원이 만든 스코어링 엔진을 제외한 전부
 
 - 무트래픽 리비전에서 먼저 확인한 뒤 트래픽을 넘기고, 직전 버전을 복구 대상으로 남기는 배포 절차
+- 점수만 보여 주지 않고 손익분기 계산, 현장 기록, 계약 전 확인, 결정 노트까지 이어지는 검토 흐름
 - 엔진·앱·데이터 버전을 따로 관리하고, 버전별 회귀 테스트로 점수가 바뀌지 않았는지 확인
 - 점수가 생존율을 예측하지 못한다는 검증 결과를 README 첫머리에 그대로 공개
 
@@ -85,12 +89,12 @@
 
 ### 🍜 지금 추천
 
-**"지금 뭐 먹지, 뭐 듣지?"** 평소 취향과 지금 상황을 나눠 받아 음식과 음악을 추천하는 웹 앱
+**"지금 뭐 먹지, 뭐 듣지?"** 지금 상황을 한 문장으로 적으면 평소 취향까지 반영해 음식과 음악을 추천하는 웹 앱
 
 **역할** · 개인 프로젝트 (기획, 프런트엔드, 서버, 배포)
 
-- 유사도 검색으로 후보를 뽑고 AI가 순위를 다시 매기는 추천 파이프라인
-- 서버나 AI가 실패하면 브라우저 규칙 추천으로 넘어가는 대체 경로
+- 추천은 AI가 하되, 꼭 빼야 할 재료는 SQL로 거르고 곡은 Apple 스토어에 실제로 있는지 확인
+- AI가 실패하면 유사도 검색, 서버까지 안 되면 브라우저 규칙으로 넘어가는 대체 경로
 - AI 심사 결과를 사람이 직접 검수해 일치율을 재는 평가 체계
 
 ![commits](https://img.shields.io/github/commit-activity/t/Ow-wL/NowRecommend?label=commits&style=flat-square)
@@ -106,17 +110,17 @@
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Ow-wL/NetPulse/releases"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/netpulse.png" alt="NetPulse 측정 중인 홈 화면" width="100%"></a>
+<a href="https://github.com/Ow-wL/NetPulse/releases"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/clutchlink.png" alt="ClutchLink 측정 중인 홈 화면" width="100%"></a>
 
-### 📡 NetPulse
+### 🎮 ClutchLink <sub>(이전 이름 NetPulse)</sub>
 
-**"인터넷이 가끔 끊기는데, 어디가 문제지?"** 간헐적인 네트워크 끊김을 기록하고, 어디서 끊겼는지 근거를 모아 보여 주는 Windows 11 진단 앱
+**"게임하다 렉이 걸렸는데, 어디가 문제지?"** 게임하는 동안 인터넷 연결을 기록하고, 렉과 끊김이 어디서 생겼는지 근거를 모아 보여 주는 Windows 11 앱
 
 **역할** · 개인 프로젝트
 
-- 끊김마다 어느 구간(내 PC, 공유기, 통신사)을 먼저 볼지 관측 근거와 함께 제시
+- 끊김마다 어느 구간(내 PC, 공유기, 인터넷 쪽)을 먼저 볼지 관측 근거와 함께 제시
 - 통신사에 보낼 리포트를 식별 정보를 가린 HTML 한 파일로 내보내기
-- WPF로 만든 첫 버전을 WinUI 3로 처음부터 다시 만들어 1.0.0 릴리스
+- WPF 첫 버전을 WinUI 3로 다시 만들고, 1.1.0에서 설치 프로그램과 앱 안 업데이트까지 제공
 
 ![commits](https://img.shields.io/github/commit-activity/t/Ow-wL/NetPulse?label=commits&style=flat-square)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
@@ -128,7 +132,35 @@
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/Ow-wL/bium/releases"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/bium.png" alt="비움으로 폴더를 스캔한 용량 지도 화면" width="100%"></a>
+
+### 🧹 비움 (Bium)
+
+**"C 드라이브가 꽉 찼는데, 뭘 지워도 되지?"** 무엇이 용량을 차지하는지 지도로 보여 주고, 고른 파일만 휴지통으로 보내는 Windows 디스크 정리 앱
+
+**역할** · 개인 프로젝트 (Rust로 만든 첫 앱)
+
+- 폴더 읽기를 여러 스레드로 나눠 약 245만 개 항목을 한 스레드보다 약 3.5배 빠르게 스캔 (같은 시기 측정 기준)
+- 영구 삭제 없이 휴지통 이동만 쓰고, 옮기기 직전과 직후에 같은 파일인지 다시 확인
+- 릴리스 전에 일회용 VM에서 실제 휴지통으로 삭제와 복원을 시험하고, 실패하면 배포를 중단
+
+![commits](https://img.shields.io/github/commit-activity/t/Ow-wL/bium?label=commits&style=flat-square)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri_2-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**[내려받기](https://github.com/Ow-wL/bium/releases)** · [저장소](https://github.com/Ow-wL/bium)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://github.com/Ow-wL/LyricsOverlay/releases"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/lyricsoverlay.png" alt="바탕화면 위에 떠 있는 가사 오버레이" width="100%"></a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 🎵 LyricsOverlay
 
@@ -180,6 +212,8 @@
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/tauri-%2324C8DB.svg?style=for-the-badge&logo=tauri&logoColor=white)
 ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 
@@ -201,12 +235,6 @@
 ![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge)
 
-**Next up** · 다음에 써 볼 기술
-
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
-
-데스크톱 도구를 더 가볍고 안전하게 만들어 보려고 Rust를 다음 목표로 잡았습니다.
-
 </div>
 
 ## 🌱 걸어온 길
@@ -219,7 +247,8 @@
 | 2026.09 ~ | [SBB](https://github.com/Ow-wL/SBB) | Spring Boot로 질문·답변 게시판을 만들며 학습 |
 | 2026.10 ~ | 상권분석 매니저, 지금 추천 | 웹 서비스 두 개를 운영 배포하고 계속 개선 |
 | 2026.11 | 경주 해커톤 참가 | 직무 체험 시뮬레이션 프로토타입 "잡네비" 제작 |
-| 2026.11 | [NetPulse](https://github.com/Ow-wL/NetPulse) | WinUI 3로 다시 만들어 1.0.0 릴리스 |
+| 2026.11 ~ | [ClutchLink](https://github.com/Ow-wL/NetPulse) | NetPulse를 WinUI 3로 다시 만들어 1.0.0 릴리스, 12월에 이름을 바꾸고 1.1.0 릴리스 |
+| 2026.12 ~ | [비움 (Bium)](https://github.com/Ow-wL/bium) | Rust와 Tauri로 만든 첫 앱. 용량 분석에서 시작해 중복 파일 정리까지 확장 |
 
 <div align="center">
 
