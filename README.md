@@ -2,13 +2,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=220&section=header&text=Lee%20JooHyoung&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Build%20it.%20Ship%20it.%20Verify%20it.&descSize=20&descAlignY=56&animation=fadeIn" alt="Lee JooHyoung" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=Web+%2B+Desktop+Developer;2+services+in+production;3+desktop+apps+released;I+write+down+what+did+not+work%2C+too" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=Full-stack+Web+Developer;TypeScript+%2B+React+%2B+FastAPI;AI+features+in+real+services;2+services+in+production;3+desktop+apps+released;I+write+down+what+did+not+work%2C+too" alt="typing" />
 
 ### 만든 것을 실제로 배포하고, 잘 되는지 검증한 결과까지 기록합니다.
 
+**주력은 웹 풀스택입니다.** TypeScript · React로 화면을, FastAPI · PostgreSQL로 서버를 만들고<br>AI 기능을 붙여 배포하고 운영하는 일까지 직접 합니다.
+
 [![상권분석 매니저](https://img.shields.io/badge/LIVE-%EC%83%81%EA%B6%8C%EB%B6%84%EC%84%9D%20%EB%A7%A4%EB%8B%88%EC%A0%80-1B5CBE?style=for-the-badge&logo=googlecloud&logoColor=white)](https://harness-commercial.web.app)
 [![지금 추천](https://img.shields.io/badge/LIVE-%EC%A7%80%EA%B8%88%20%EC%B6%94%EC%B2%9C-F97316?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nowrec.kr/)
-[![ClutchLink](https://img.shields.io/badge/DOWNLOAD-ClutchLink-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Ow-wL/NetPulse/releases)
+[![ClutchLink](https://img.shields.io/badge/DOWNLOAD-ClutchLink-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Ow-wL/ClutchLink/releases)
 [![비움](https://img.shields.io/badge/DOWNLOAD-%EB%B9%84%EC%9B%80%20Bium-14213D?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/Ow-wL/bium/releases)
 [![LyricsOverlay](https://img.shields.io/badge/DOWNLOAD-LyricsOverlay-7C3AED?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Ow-wL/LyricsOverlay/releases)
 
@@ -32,7 +34,7 @@
 
 버전을 올리며 계속 고칩니다
 
-[![ClutchLink](https://img.shields.io/github/v/release/Ow-wL/NetPulse?label=ClutchLink&style=flat-square&color=0078D4)](https://github.com/Ow-wL/NetPulse/releases)
+[![ClutchLink](https://img.shields.io/github/v/release/Ow-wL/ClutchLink?label=ClutchLink&style=flat-square&color=0078D4)](https://github.com/Ow-wL/ClutchLink/releases)
 [![비움](https://img.shields.io/github/v/release/Ow-wL/bium?label=%EB%B9%84%EC%9B%80&style=flat-square&color=2BB39A)](https://github.com/Ow-wL/bium/releases)
 [![LyricsOverlay](https://img.shields.io/github/v/release/Ow-wL/LyricsOverlay?label=LyricsOverlay&style=flat-square&color=41CD52)](https://github.com/Ow-wL/LyricsOverlay/releases)
 
@@ -45,7 +47,7 @@
 
 [![상권분석](https://img.shields.io/github/actions/workflow/status/Ow-wL/harness-commercial/check.yml?label=%EC%83%81%EA%B6%8C%EB%B6%84%EC%84%9D&style=flat-square)](https://github.com/Ow-wL/harness-commercial/actions)
 [![지금 추천](https://img.shields.io/github/actions/workflow/status/Ow-wL/NowRecommend/server-ci.yml?label=%EC%A7%80%EA%B8%88%20%EC%B6%94%EC%B2%9C&style=flat-square)](https://github.com/Ow-wL/NowRecommend/actions)
-[![ClutchLink](https://img.shields.io/github/actions/workflow/status/Ow-wL/NetPulse/ci.yml?label=ClutchLink&style=flat-square)](https://github.com/Ow-wL/NetPulse/actions)
+[![ClutchLink](https://img.shields.io/github/actions/workflow/status/Ow-wL/ClutchLink/ci.yml?label=ClutchLink&style=flat-square)](https://github.com/Ow-wL/ClutchLink/actions)
 [![비움](https://img.shields.io/github/actions/workflow/status/Ow-wL/bium/release.yml?label=%EB%B9%84%EC%9B%80&style=flat-square)](https://github.com/Ow-wL/bium/actions)
 [![LyricsOverlay](https://img.shields.io/github/actions/workflow/status/Ow-wL/LyricsOverlay/tests.yml?label=LyricsOverlay&style=flat-square)](https://github.com/Ow-wL/LyricsOverlay/actions)
 
@@ -55,7 +57,9 @@
 
 <sub>위 배지는 지금 이 순간의 상태를 실시간으로 보여 주고, 누르면 해당 서비스나 릴리스 페이지로 이동합니다.</sub>
 
-## 🚀 대표 프로젝트
+## ⭐ 시그니처 프로젝트
+
+실제로 운영하면서 계속 고치고 있는 웹 서비스입니다.
 
 <table>
 <tr>
@@ -107,10 +111,17 @@
 
 </td>
 </tr>
+</table>
+
+## 🖥️ 데스크톱 앱
+
+직접 겪은 불편을 풀려고 만들어 릴리스한 Windows 앱입니다.
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Ow-wL/NetPulse/releases"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/clutchlink.png" alt="ClutchLink 측정 중인 홈 화면" width="100%"></a>
+<a href="https://github.com/Ow-wL/ClutchLink/releases"><img src="https://raw.githubusercontent.com/Ow-wL/Ow-wL/main/assets/clutchlink.png" alt="ClutchLink 측정 중인 홈 화면" width="100%"></a>
 
 ### 🎮 ClutchLink <sub>(이전 이름 NetPulse)</sub>
 
@@ -122,12 +133,12 @@
 - 통신사에 보낼 리포트를 식별 정보를 가린 HTML 한 파일로 내보내기
 - WPF 첫 버전을 WinUI 3로 다시 만들고, 1.1.0에서 설치 프로그램과 앱 안 업데이트까지 제공
 
-![commits](https://img.shields.io/github/commit-activity/t/Ow-wL/NetPulse?label=commits&style=flat-square)
+![commits](https://img.shields.io/github/commit-activity/t/Ow-wL/ClutchLink?label=commits&style=flat-square)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![WinUI 3](https://img.shields.io/badge/WinUI_3-0078D4?style=flat-square&logo=windows11&logoColor=white)
 
-**[내려받기](https://github.com/Ow-wL/NetPulse/releases)** · [저장소](https://github.com/Ow-wL/NetPulse)
+**[내려받기](https://github.com/Ow-wL/ClutchLink/releases)** · [저장소](https://github.com/Ow-wL/ClutchLink)
 
 </td>
 <td width="50%" valign="top">
@@ -196,36 +207,41 @@
 
 <div align="center">
 
-**Web**
+**주력 · 웹 풀스택과 AI**
 
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
-**Desktop**
+**배포 · 운영**
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+
+**데스크톱**
+
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
 ![Tauri](https://img.shields.io/badge/tauri-%2324C8DB.svg?style=for-the-badge&logo=tauri&logoColor=white)
 ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white)
+
+**학습하며 써 본 기술**
+
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-
-**Data · Infra**
-
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-**Tools**
+**도구**
 
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
@@ -247,7 +263,7 @@
 | 2026.09 ~ | [SBB](https://github.com/Ow-wL/SBB) | Spring Boot로 질문·답변 게시판을 만들며 학습 |
 | 2026.10 ~ | 상권분석 매니저, 지금 추천 | 웹 서비스 두 개를 운영 배포하고 계속 개선 |
 | 2026.11 | 경주 해커톤 참가 | 직무 체험 시뮬레이션 프로토타입 "잡네비" 제작 |
-| 2026.11 ~ | [ClutchLink](https://github.com/Ow-wL/NetPulse) | NetPulse를 WinUI 3로 다시 만들어 1.0.0 릴리스, 12월에 이름을 바꾸고 1.1.0 릴리스 |
+| 2026.11 ~ | [ClutchLink](https://github.com/Ow-wL/ClutchLink) | NetPulse를 WinUI 3로 다시 만들어 1.0.0 릴리스, 12월에 이름을 바꾸고 1.1.0 릴리스 |
 | 2026.12 ~ | [비움 (Bium)](https://github.com/Ow-wL/bium) | Rust와 Tauri로 만든 첫 앱. 용량 분석에서 시작해 중복 파일 정리까지 확장 |
 
 <div align="center">
